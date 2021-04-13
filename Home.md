@@ -1,0 +1,17 @@
+Welcome to the Mod-sdk wiki!
+
+Mod-sdk is the extensive mod support implemented into Classic REbirth. It provides support for a number of neat features required to create modifications to Biohazard 3 SourceNext with the DLL on top. In other words you can have a mod on top of the original game without it interfering with the main game in the slightest.
+
+## Where to start
+* [How to setup a mod](How-to-setup-a-mod)
+* [Manifest file](Manifest-file)
+* [Description file](Description-file)
+
+## Built in mod support
+* [XML files](XML-files)
+
+## Useful stuff
+* [Debug mode](Debug-mode)
+* [Developer mode](Developer-mode)
+* [Hotkeys](Hotkeys)
+* [Mod-sdk tools](https://github.com/Gemini-Loboto3/RE3-Mod-SDK)
