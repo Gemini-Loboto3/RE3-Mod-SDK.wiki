@@ -1,1 +1,1 @@
-Mod-sdk, your new religion for Resident Evil 2 modding.
+Mod-sdk, the only way to have a cruel cold Carlosless world.
